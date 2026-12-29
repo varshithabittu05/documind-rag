@@ -1,0 +1,1 @@
+{"description":"Document Q&A with retrieval-augmented generation, citations and retrieval evaluation","engines":{"node":">=20"},"license":"MIT","main":"src/server.js","name":"documind-rag","scripts":{"eval":"node src/eval.js","start":"node src/server.js","test":"node --test"},"type":"module","version":"1.0.0"}
